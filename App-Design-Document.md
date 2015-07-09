@@ -25,17 +25,17 @@ Settings - Change settings (e.g. Alert customization)
 ### Data Models
 
 ## MVP Milestones.
-Week 4
- -Finish MockUps/Design
-Week 5
- -Start Coding
- -Find a way Connect API's
-Week 6
- -Release Beta
- -Add more options for alerts
-Week 7
- -User Testing
- -Revise Code
-Week 8
- -Polish UI
- -Revise Code
+# Week 4
+  -Finish MockUps/Design
+# Week 5
+  -Start Coding
+  -Find a way Connect API's
+# Week 6
+  -Release Beta
+  -Add more options for alerts
+# Week 7
+  -User Testing
+  -Revise Code
+# Week 8
+  -Polish UI
+  -Revise Code
