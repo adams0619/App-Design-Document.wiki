@@ -29,7 +29,8 @@ Settings - Change settings (e.g. Alert customization)
   -Finish MockUps/Design
 # Week 5
   -Start Coding
-  -Find a way Connect API's
+  -Find Useful libraries/API's
+  -Finish working prototype?
 # Week 6
   -Release Beta
   -Add more options for alerts
